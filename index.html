@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Книжки</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="/index.html" class="logo">Меню</a>
+            <nav>
+                <ul>
+                    <li><a href="">Про мене</a></li>
+                    <li><a href="">Інформація</a></li>
+                    <li><a href="">Новини</a></li>
+                </ul>
+            </nav>
+        </div>
+        <h1>Книжки - моє хобі, і я розкажу чому</h1>
+    </header>
+    <main>
+        <section class="hero">
+            <figure>
+                <img src="images/main.jpg" alt="Робочий стіл з книгами" width="800"/>
+            </figure>
+        </section>
+    </main>
+    <section class="short-history">
+        <p>
+            Я полюбила читання ще з дитинства. <br/>
+            Пам’ятаю одне літо, коли дні тягнулися надзвичайно повільно, <br/>
+             а світ здавався маленьким і трохи нудним. <br/>
+            Саме тоді мій однокласник порадив мені книгу, <br/>
+            яка буквально перевернула мій світ. Я відкрила її без особливих очікувань, <br/>
+            але закрила вже зовсім іншою людиною.
+        </p>
+        <figure>
+            <img src="images/section_2.jpg" alt="дівчина читає книгу" width="250"/>
+        </figure>
+    </section>
+    <section class="top-books">
+        <h2>Мій топ книжок за весь час <br/>
+        (перше не є кращим — останнє не є гіршим)</h2>
+        <ol>
+            <li>"Щиголь" Донна Тартт</li>
+            <li>"Звіяні вітром" Маргарет Мітчелл</li>
+            <li>"Двір шипів і троянд" Сара Дж. Маас</li>
+            <li>"Колесо часу" Роберт Джордан</li>
+            <li>"Захопити тринадцятого" Хлої Волш</li>
+        </ol>
+    </section>
+    <section class="form">
+        <h3>Позичити в мене книгу</h3>
+        <form>
+            <fieldset>
+                <legend>Форма для заповнення</legend>
+                <label for="name">Імʼя</label><br/>
+                <input type="text" id="name" name="login"><br/>
+                <label for="tel">Номер телефону</label><br/>
+                <input type="tel" id="tel" placeholder="099-123-4567" pattern="[0-9]{10}" required><br/> 
+                <label for="messenger">Ваше повідомлення</label><br/>
+                <textarea name="messenger" id="messenger"></textarea>
+                <br/>
+                <select>
+                    <option value="1">"Щиголь"</option>
+                    <option value="2">"Звіяні вітром"</option>
+                    <option value="3">"Двір шипів і троянд"</option>
+                    <option value="4">"Колесо часу"</option>
+                    <option value="5">"Захопити тринадцятого"</option>
+                </select><br/>
+                <label for="days">Узяти книгу на днів (1-14):</label> <br/>
+                <input type="number" id="days" name="days" min="1" max="14"/> <br/>              
+                <input type="submit" id="confirm" value="Підтвердити"/>
+            </fieldset>
+        </form>
+    </section>
+</body>
+</html>
